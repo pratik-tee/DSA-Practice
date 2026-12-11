@@ -220,6 +220,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/pratik-tee/DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [0146-lru-cache](https://github.com/pratik-tee/DSA-Practice/tree/master/0146-lru-cache) |
 ## Doubly-Linked List
 |  |
@@ -488,6 +489,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0025-reverse-nodes-in-k-group](https://github.com/pratik-tee/DSA-Practice/tree/master/0025-reverse-nodes-in-k-group) |
 | [3483-unique-3-digit-even-numbers](https://github.com/pratik-tee/DSA-Practice/tree/master/3483-unique-3-digit-even-numbers) |
 ## Bracket Sequences
 |  |
