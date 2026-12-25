@@ -132,6 +132,7 @@
 | [0200-number-of-islands](https://github.com/pratik-tee/DSA-Practice/tree/master/0200-number-of-islands) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pratik-tee/DSA-Practice/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0322-coin-change](https://github.com/pratik-tee/DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/pratik-tee/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0542-01-matrix](https://github.com/pratik-tee/DSA-Practice/tree/master/0542-01-matrix) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pratik-tee/DSA-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/pratik-tee/DSA-Practice/tree/master/0724-find-pivot-index) |
@@ -319,6 +320,7 @@
 | [0115-distinct-subsequences](https://github.com/pratik-tee/DSA-Practice/tree/master/0115-distinct-subsequences) |
 | [0152-maximum-product-subarray](https://github.com/pratik-tee/DSA-Practice/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/pratik-tee/DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/pratik-tee/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 | [0516-longest-palindromic-subsequence](https://github.com/pratik-tee/DSA-Practice/tree/master/0516-longest-palindromic-subsequence) |
 | [0542-01-matrix](https://github.com/pratik-tee/DSA-Practice/tree/master/0542-01-matrix) |
 | [1092-shortest-common-supersequence](https://github.com/pratik-tee/DSA-Practice/tree/master/1092-shortest-common-supersequence) |
@@ -475,6 +477,7 @@
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/pratik-tee/DSA-Practice/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/pratik-tee/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -526,4 +529,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/pratik-tee/DSA-Practice/tree/master/1201-ugly-number-iii) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/pratik-tee/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
