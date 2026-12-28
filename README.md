@@ -181,6 +181,7 @@
 | [3882-minimum-xor-path-in-a-grid](https://github.com/pratik-tee/DSA-Practice/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/pratik-tee/DSA-Practice/tree/master/3886-sum-of-sortable-integers) |
 | [3904-smallest-stable-index-ii](https://github.com/pratik-tee/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pratik-tee/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -215,6 +216,7 @@
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/pratik-tee/DSA-Practice/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/pratik-tee/DSA-Practice/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3904-smallest-stable-index-ii](https://github.com/pratik-tee/DSA-Practice/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pratik-tee/DSA-Practice/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
