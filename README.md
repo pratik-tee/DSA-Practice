@@ -264,6 +264,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/pratik-tee/DSA-Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0162-find-peak-element](https://github.com/pratik-tee/DSA-Practice/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/pratik-tee/DSA-Practice/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/pratik-tee/DSA-Practice/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1201-ugly-number-iii](https://github.com/pratik-tee/DSA-Practice/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pratik-tee/DSA-Practice/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -546,4 +547,8 @@
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/pratik-tee/DSA-Practice/tree/master/0416-partition-equal-subset-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pratik-tee/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
